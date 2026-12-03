@@ -1,10 +1,10 @@
 // Archivo generado por scripts/actualizar-capitulos.mjs — no editar a mano.
 window.JOHNKER = {
-  "actualizado": "2026-12-02T12:57:21.325Z",
+  "actualizado": "2026-12-03T13:13:28.424Z",
   "canal": {
     "url": "https://www.youtube.com/@JOHNKERYSUAMIGOREALOFICIAL",
-    "suscriptores": null,
-    "videos": null
+    "suscriptores": "1.31 K suscriptores",
+    "videos": 112
   },
   "capitulos": [
     {
