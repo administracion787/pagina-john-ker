@@ -1,6 +1,6 @@
 // Archivo generado por scripts/actualizar-capitulos.mjs — no editar a mano.
 window.JOHNKER = {
-  "actualizado": "2026-12-30T23:09:19.698Z",
+  "actualizado": "2026-12-31T18:23:44.411Z",
   "canal": {
     "url": "https://www.youtube.com/@JOHNKERYSUAMIGOREALOFICIAL",
     "suscriptores": null,
@@ -151,10 +151,10 @@ window.JOHNKER = {
       "num": 18,
       "id": "agxvX99WVP8",
       "titulo": "Sobreviví al Desfile de los Diablitos en Santafe de Antioquia",
-      "duracion": "0:00",
-      "vistas": 0,
-      "fecha": null,
-      "descripcion": "",
+      "duracion": "18:51",
+      "vistas": 6491,
+      "fecha": "2026-05-19",
+      "descripcion": "En este capítulo 18, John Ker y su Amigo Real llegan a uno de los momentos más intensos y tradicionales de su viaje: la celebración del famoso Desfile de los Diablitos en Santa Fe de Antioquia 🔥👹\n\nEsta vez, la ciudad cambia por completo de ambiente. Las calles coloniales de Santa Fe de Antioquia se llenan de color, máscaras, música y personajes que representan una de las tradiciones más llamativas de la región. \n\nEntre la multitud, John Ker se sumerge en la energía del desfile, viviendo de cerca la cultura, la historia y el significado detrás de esta festividad tan emblemática.\nDurante el recorrido, exploramos el ambiente del pueblo en plena fiesta, con encuentros inesperados, momentos de…",
       "ruta": null,
       "etapa": "colombia",
       "lugar": "Santa Fe de Antioquia",
